@@ -22,7 +22,7 @@ This project delivers a fully interactive **Power BI dashboard** for PhonePe —
 
 ## 🙋 About
 
-Built as a portfolio project to analyzes PhonePe transaction data to uncover growth trends, user behavior, and payment performance through an interactive Power BI dashboard.
+Built as a portfolio project to analyze PhonePe transaction data to uncover growth trends, user behavior, and payment performance through an interactive Power BI dashboard.
 
 **Open to data analyst, business analyst, and analytics engineer roles.**
 
